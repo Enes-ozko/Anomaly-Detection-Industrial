@@ -1,0 +1,9 @@
+names:
+- Fonctionnement normal
+- "Arr\xEAt"
+- Post-it jaunes
+- Ruban bleu
+nc: 4
+test: ../datasets/validation
+train: ../datasets/train
+val: ../datasets/test

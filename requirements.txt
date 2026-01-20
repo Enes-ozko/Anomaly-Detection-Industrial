@@ -1,0 +1,11 @@
+opencv-python
+ultralytics
+numpy
+pillow
+matplotlib
+seaborn
+tensorflow
+scikit-learn
+hdbscan
+tqdm
+pyyaml
