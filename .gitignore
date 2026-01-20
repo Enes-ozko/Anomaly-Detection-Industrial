@@ -1,0 +1,12 @@
+datasets/
+runs/
+*.pt
+*.onnx
+.DS_Store
+notebooks/black_images/
+notebooks/readable_images/
+notebooks/runs/
+
+*.jpg
+*.jpeg
+*.png
